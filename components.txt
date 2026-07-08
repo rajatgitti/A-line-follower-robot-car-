@@ -1,0 +1,8 @@
+Arduino UNO
+L298N Motor Driver
+IR Sensor Module ×2
+DC Geared Motor ×2
+Robot Chassis
+Caster Wheel
+18650 Battery Pack
+Connecting Wires
